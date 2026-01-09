@@ -1,0 +1,14 @@
+# Ignore compiled binaries
+client
+tracker
+x
+
+# Ignore object files
+*.o
+*.out
+
+# Ignore temporary files
+*.log
+
+*.txt
+*.py
